@@ -1,0 +1,6 @@
+@wechatMiniProgram_HostAddress = http://localhost:5223
+
+GET {{wechatMiniProgram_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
